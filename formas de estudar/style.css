@@ -1,0 +1,27 @@
+body {
+    background-image: url("caderno.jfif");
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+h3 {
+     background-color: rgb(112, 122, 119);
+   padding: 15px 0;
+   color: black;
+   font-weight: bold;
+   border-radius: 50px;
+    text-align: center;
+    cursor: pointer;
+    margin:400px auto;
+
+}

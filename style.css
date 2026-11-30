@@ -1,0 +1,42 @@
+body {
+    background-image: url("escola.jfif");
+    background-size: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: aqua;
+}
+
+p {
+    text-align: center;
+}
+
+a p{
+    background-color: rgb(112, 122, 119);
+   padding: 15px 0;
+   width: 20%;
+   color: black;
+   font-weight: bold;
+   border-radius: 50px;
+    text-align: center;
+    transition: 1s all;
+    cursor: pointer;
+    margin:20px auto;
+}
+
+a p:hover{
+    background-color: rgb(253, 241, 241);
+   transform: scale(1.2);
+}
+
+h2 {
+     background-color: rgb(112, 122, 119);
+   padding: 15px 0;
+   color: black;
+   font-weight: bold;
+   border-radius: 50px;
+    text-align: center;
+    cursor: pointer;
+    margin:400px auto;
+}
